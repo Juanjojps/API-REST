@@ -1,0 +1,72 @@
+QMainWindow {
+    background-color: #121212;
+}
+
+QScrollArea {
+    background-color: transparent;
+    border: none;
+}
+
+QWidget#ContenidoScroll {
+    background-color: transparent;
+}
+
+/* Estilos de Tarjeta Cripto */
+QFrame#TarjetaCripto {
+    background-color: #1E1E1E;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+QFrame#TarjetaCripto:hover {
+    background-color: #252525;
+    border: 1px solid #555;
+}
+
+QLabel#NombreCripto {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QLabel#SimboloCripto {
+    color: #888888;
+    font-size: 14px;
+}
+
+QLabel#PrecioCripto {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+QLabel#CambioCripto {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Cabecera */
+QLabel#TituloPrincipal {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+QPushButton#BotonActualizar {
+    background-color: #2962FF;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+QPushButton#BotonActualizar:hover {
+    background-color: #0039CB;
+}
+
+QPushButton#BotonActualizar:pressed {
+    background-color: #002171;
+}
